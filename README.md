@@ -15,7 +15,7 @@ Esta tabla se regenera sola desde [`models/catalog.json`](models/catalog.json) y
 | Estándar | Claude Sonnet 5.5 | high | Trabajo claro y bien descrito: implementar algo definido, tests, correos, documentos, tablas, análisis que sabes explicar. |
 | Profundo | Claude Opus 5.5 | high | Trabajo complejo o aún sin definir: arquitectura, causas desconocidas, decisiones abiertas, cambios en muchos archivos. |
 | Máximo | Claude Opus 5.5 | xhigh | Lo más difícil: fallos intermitentes, concurrencia, seguridad, o cuando el nivel Profundo ya falló. |
-| Frontera | Claude Fable 5.1 | high | Investigación larga de varios pasos, sesiones de agente de horas, informes completos. Solo a petición o tras dos fallos en Máximo. |
+| Frontera | Claude Fable 5.2 | high | Investigación larga de varios pasos, sesiones de agente de horas, informes completos. Solo a petición o tras dos fallos en Máximo. |
 <!-- tiers:end -->
 
 El catálogo completo, con precios y niveles de esfuerzo de cada modelo, está en [`docs/MODELOS.md`](docs/MODELOS.md).

@@ -3,7 +3,7 @@
 
 claude.ai no puede cambiar de modelo por sí solo. Con este bloque, Claude te avisa en una línea cuando otro modelo encaja mejor con lo que pides, y tú lo cambias en el selector de modelo.
 
-**Cómo usarlo:** copia el texto entre las dos líneas y pégalo en **Ajustes → Perfil → Preferencias** (o en las instrucciones de un Proyecto). Catálogo del 2026-10-10: cuando Anthropic publique un modelo nuevo, este archivo se regenera y basta con volver a copiarlo.
+**Cómo usarlo:** copia el texto entre las dos líneas y pégalo en **Ajustes → Perfil → Preferencias** (o en las instrucciones de un Proyecto). Catálogo del 2026-12-07: cuando Anthropic publique un modelo nuevo, este archivo se regenera y basta con volver a copiarlo.
 
 ---
 
@@ -11,8 +11,8 @@ Selección de modelo: clasifica en silencio cada petición por lo que pido, no p
 RÁPIDO (Claude Haiku 5.5): consultas, reescrituras, traducciones, resúmenes, formato, extraer datos de un documento.
 ESTÁNDAR (Claude Sonnet 5.5): trabajo normal y bien descrito: correos, documentos, tablas, análisis que sé explicar, código claro.
 PROFUNDO (Claude Opus 5.5): trabajo complejo o aún sin definir: decisiones abiertas, estrategia, causas desconocidas, análisis con muchas variables.
-FRONTERA (Claude Fable 5.1): investigación larga de varios pasos, o un informe, hoja de cálculo o presentación completos de principio a fin.
-Solo si el modelo actual encaja claramente mal (PROFUNDO o FRONTERA en Claude Haiku 5.5 o Claude Sonnet 5.5; RÁPIDO en Claude Opus 5.5 o Claude Fable 5.1), empieza la respuesta con una línea: "⚙ Mejor opción: <modelo>". Si te pregunto qué modelo usar, recomiéndalo con este criterio. En cualquier otro caso, no menciones nada de esto.
+FRONTERA (Claude Fable 5.2): investigación larga de varios pasos, o un informe, hoja de cálculo o presentación completos de principio a fin.
+Solo si el modelo actual encaja claramente mal (PROFUNDO o FRONTERA en Claude Haiku 5.5 o Claude Sonnet 5.5; RÁPIDO en Claude Opus 5.5 o Claude Fable 5.2), empieza la respuesta con una línea: "⚙ Mejor opción: <modelo>". Si te pregunto qué modelo usar, recomiéndalo con este criterio. En cualquier otro caso, no menciones nada de esto.
 
 ---
 
@@ -24,4 +24,4 @@ Solo si el modelo actual encaja claramente mal (PROFUNDO o FRONTERA en Claude Ha
 | Estándar | Claude Sonnet 5.5 | high | `!std` | Trabajo claro y bien descrito: implementar algo definido, tests, correos, documentos, tablas, análisis que sabes explicar. |
 | Profundo | Claude Opus 5.5 | high | `!deep` | Trabajo complejo o aún sin definir: arquitectura, causas desconocidas, decisiones abiertas, cambios en muchos archivos. |
 | Máximo | Claude Opus 5.5 | xhigh | `!max` | Lo más difícil: fallos intermitentes, concurrencia, seguridad, o cuando el nivel Profundo ya falló. |
-| Frontera | Claude Fable 5.1 | high | `!fable` | Investigación larga de varios pasos, sesiones de agente de horas, informes completos. Solo a petición o tras dos fallos en Máximo. |
+| Frontera | Claude Fable 5.2 | high | `!fable` | Investigación larga de varios pasos, sesiones de agente de horas, informes completos. Solo a petición o tras dos fallos en Máximo. |
